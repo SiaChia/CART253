@@ -154,6 +154,7 @@
 
 • [A Windy Fall Day code link](https://github.com/SiaChia/CART253/tree/main/topics/prototypes/Arrays/A%20Windy%20Fall%20Day)
 
-
+#### Presentation 
+• [Power Point Link](https://liveconcordia-my.sharepoint.com/:p:/g/personal/a_iliop_live_concordia_ca/IQC4xVPGjLeVRrujoWnKsK_lAQ7hM4AGesAqArnBA4enoP4?e=tOWRRh)
 
 
