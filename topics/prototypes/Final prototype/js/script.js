@@ -423,6 +423,8 @@ function drawGameOverScreen() {
  */
 function drawNextLevelScreen() {
 
+    // Background image
+    image(instructionsBackground, 0, 0, 640, 600);
 }
 
 /**
@@ -579,7 +581,7 @@ function mousePressed() {
         if (mouseX > 300 && mouseX < 510 &&
             mouseY > 350 && mouseY < 590) {
 
-            bunnyVisible = true;
+            currentScreen = "nextLevel";
         }
 
         // If the player clicks outside the bunny
