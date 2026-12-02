@@ -101,4 +101,4 @@ I worked very hard on this and I am extremely proud to share it with all of you!
 
 >- The source code for Out of Place is licensed under the MIT License. You are free to use, copy, modify, and distribute the code, provided that the original copyright and license notice are included.
 
->- Original artwork, illustrations, backgrounds, and visual assets are excluded from this license and may not be reused without permission.
+>- Original artwork, illustrations, backgrounds, and visual assets are excluded from this license and may not be reused without permissions 

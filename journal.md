@@ -130,3 +130,23 @@ This project is heavily inspired by the game series “Resident Evil” when cre
 
 Overall, this week has helped me better understand the concept I want to do and theme I want to accomplish. I’ve realized how much work and effort really goes on to making a detailed game when you are responsible for the art aspect and coding aspect of the game. Moving forward throughout the week, I’ll be adding more process images to this journal entry. I will be focusing on finishing my objects and implementing them into the game. I am excited to see how it will turn out and looking forward to my classmate’s playtesting it.  
 ![instructions](./images/instructions.png)
+
+![bunny](./images/stuffedbunny.png)
+
+## Tuesday, December 1st, 2026
+
+### Final Prototype: Week 3
+
+This week, I primarily just focused on the programming of my final prototype “Out of Place”. As I get closer to finishing the game, I realized how much hard work goes into turning drawings into something playable. This week I coded my first level of the game as well as my game over screen.  I also finished all my visuals that I’ll be adding to my game. I feel like my prototype is taking me way longer than expected because I decided to add drawings as my visuals. Furthermore, I made my life more complicated by drawing everything and now I somewhat regret it. 
+
+Coding for this project went relatively smooth but at times got frustrating.  I essentially added functions for all my screens so it would be easier to navigate through. I think that this project improved my understanding of functions and conditions. Initially, I was very confused on how I would create different screens and I had a friend suggest that I create a variable called currentScreen to act as a navigation for my screens. This suggestion saved my life! I learned that this variable somehow stores information about which screen the player is currently viewing. For example, when its value is “title”, the title screen will be displayed.  The draw function checks the value with the conditions I put and calls the appropriate function for the screen. This helped learn what adding variables can really do if you know how to use them.
+
+I was a bit scared to use arrays and loops as I didn’t really understand these concepts that much in my codes. However, I forced myself to learn and have a better understanding of them to incorporate them into my code. I used arrays to store the player’s the hearts; each value represents if a heart is still active or lost. I used loops to go through the array and show the remaining hearts.  It then will remove a heart whenever a player makes a mistake in the game. Adding a health system to my code really elevated my code and allowed me to get out of my comfort zone and learn about the topics I was uncomfortable. 
+
+After drawing all my visuals, I realized I kind of regret it. I honestly was too far into creating visuals to stop so I finished them. Nonetheless, this took way too much of my time and I ended up spending time on something that didn’t matter for the assignment. This left me being behind in my code causing me to stay up all night and day working on it. It also set me back for other assignments I had to complete. I did still draw in code for my buttons but primarily all my visuals were drawn. Even though my visuals were unnecessary, somebody in class during my presentation had commented that without them, the game wouldn’t give that creepy, weird feel. I honestly agree with this person, this comment made me feel better about all that work. Regardless, I think next time I’ll only draw visuals if it required, or for my own personal projects.
+
+Despite these frustrations, I’ve had so much fun creating this project and I genuinely feel proud of myself for being able to code a game when I started without any experience in programming. 
+
+![Level1](./images/level1.png)
+
+![GameOver](./images/Gameover.png)

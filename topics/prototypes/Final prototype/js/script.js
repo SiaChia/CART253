@@ -31,14 +31,17 @@ let dresserImage;
 let lampImage;
 let mirrorImage;
 let bunnyImage;
+
 // Bunny visibility
 let bunnyVisible = true;
 let rockingChairImage;
 let entityImage;
+
 // Entity movement
 let entityX = -180;
 let entitySpeed = 7;
 let entityMoving = false;
+
 // Health heart image
 let heartImage;
 
