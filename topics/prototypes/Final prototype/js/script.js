@@ -490,6 +490,11 @@ function draw() {
     else if (currentScreen === "level1") {
         drawLevel1Screen();
     }
+
+    // Next level screen
+    else if (currentScreen === "nextLevel") {
+        drawNextLevelScreen();
+    }
 }
 
 /**
