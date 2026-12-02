@@ -154,7 +154,17 @@
 
 • [A Windy Fall Day code link](https://github.com/SiaChia/CART253/tree/main/topics/prototypes/Arrays/A%20Windy%20Fall%20Day)
 
-#### Presentation 
+#### Final Prototype Presentation 
 
 • [Out of Place Final Presentation.pdf](https://github.com/user-attachments/files/35697289/Out.of.Place.Final.Presentation.pdf)
+
+![Presentation](./images/Screenshot%202026-12-01%20202017.png)
+
+#### Final Prototype: Out Of Place
+
+• [Out Of Place website link](https://siachia.github.io/CART253/topics/prototypes/Final%20prototype/)
+
+• [Out Of Place code link](https://github.com/SiaChia/CART253/tree/main/topics/prototypes/Final%20prototype)
+
+
 
