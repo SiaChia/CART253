@@ -1,4 +1,3 @@
-[Rough Draft of presentation.pdf](https://github.com/user-attachments/files/35697267/Rough.Draft.of.presentation.pdf)
 # Sia's Prototyping Projects 
 ![banner](./images/banner.png)
 
