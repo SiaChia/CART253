@@ -1,3 +1,4 @@
+[Rough Draft of presentation.pdf](https://github.com/user-attachments/files/35697267/Rough.Draft.of.presentation.pdf)
 # Sia's Prototyping Projects 
 ![banner](./images/banner.png)
 
@@ -154,6 +155,7 @@
 
 • [A Windy Fall Day code link](https://github.com/SiaChia/CART253/tree/main/topics/prototypes/Arrays/A%20Windy%20Fall%20Day)
 
+#### Presentation 
 
-
+• [Out of Place Final Presentation.pdf](https://github.com/user-attachments/files/35697289/Out.of.Place.Final.Presentation.pdf)
 
