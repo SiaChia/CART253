@@ -156,7 +156,7 @@
 
 #### Final Prototype Presentation 
 
-• [Out of Place Final Presentation.pdf](https://github.com/user-attachments/files/35697289/Out.of.Place.Final.Presentation.pdf)
+• [Out Of Place Final Presentation.pdf](https://github.com/user-attachments/files/35697289/Out.of.Place.Final.Presentation.pdf)
 
 ![Presentation](./images/Screenshot%202026-12-01%20202017.png)
 
