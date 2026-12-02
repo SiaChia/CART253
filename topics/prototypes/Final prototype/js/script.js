@@ -419,6 +419,13 @@ function drawGameOverScreen() {
 }
 
 /**
+ * Displays the next level screen
+ */
+function drawNextLevelScreen() {
+
+}
+
+/**
  * Restarts the current level
  */
 function retryGame() {
