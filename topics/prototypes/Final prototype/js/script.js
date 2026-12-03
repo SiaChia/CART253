@@ -940,6 +940,11 @@ function mousePressed() {
         mouseY > 342 && mouseY < 398) {
 
         currentScreen = nextLevel;
+
+        // Restart timer
+        timer = 10;
+        startTime = millis();
+        memorizing = true;
     }
 
     // Level 1 button
