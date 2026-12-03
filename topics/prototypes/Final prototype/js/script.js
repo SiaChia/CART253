@@ -633,6 +633,16 @@ function mousePressed() {
 
     }
 
+    // Level 2 button
+    else if (currentScreen === "levels" &&
+        mouseX > level2X - levelSize / 2 &&
+        mouseX < level2X + levelSize / 2 &&
+        mouseY > levelY - levelSize / 2 &&
+        mouseY < levelY + levelSize / 2) {
+
+        currentScreen = "level2";
+    }
+
     // Next button on next level screen
     else if (currentScreen === "nextLevel" &&
         mouseX > 250 && mouseX < 390 &&
