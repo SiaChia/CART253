@@ -642,7 +642,7 @@ function drawLevel3Screen() {
     else {
 
         // Entity in the middle of the room
-        image(entityImage, 170, 100, 300, 400);
+        image(entityImage, 170, 100 + sin(frameCount) * 15, 300, 400);
     }
 
     // Timer display
