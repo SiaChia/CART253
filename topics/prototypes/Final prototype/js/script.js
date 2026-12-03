@@ -695,12 +695,24 @@ function drawEndingDialogue() {
     textSize(35);
     textAlign(LEFT, CENTER);
     noStroke();
-    fill("#ffc8e3");
+    fill("#ffd4c8");
 
     // First message
     if (endingDialogueNumber === 0) {
         text("You weren't supposed to escape...", 55, 500);
     }
+
+    // Second message
+    else if (endingDialogueNumber === 1) {
+        text("Everyone leaves me...", 55, 500);
+    }
+
+    // Third message
+    else if (endingDialogueNumber === 2) {
+        text("DONT LEAVE ME...", 55, 500);
+    }
+
+    pop();
 }
 
 /**
@@ -1000,6 +1012,15 @@ function mousePressed() {
 
             showingEndingDialogue = true;
         }
+    }
+
+    // Click the dialogue box to show the next message
+    else if (currentScreen === "level3" &&
+        showingEndingDialogue === true &&
+        mouseX > 30 && mouseX < 610 &&
+        mouseY > 440 && mouseY < 560) {
+
+        endingDialogueNumber = endingDialogueNumber + 1;
     }
 
     // Find the missing bunny
