@@ -719,6 +719,12 @@ function drawEndingDialogue() {
  * Displays the final ending screen
  */
 function drawEndingScreen() {
+
+    // Black background
+    background("#000000");
+
+    // Display the massive entity
+    image(entityImage, -100, -100, 850, 800);
 }
 
 /**
@@ -989,12 +995,27 @@ function mousePressed() {
         }
     }
 
-    // Next button on next level screen
-    else if (currentScreen === "nextLevel" &&
-        mouseX > 250 && mouseX < 390 &&
-        mouseY > 342 && mouseY < 398) {
+    // Click the dialogue box to show the next message
+    else if (currentScreen === "level3" &&
+        showingEndingDialogue === true &&
+        mouseX > 30 && mouseX < 610 &&
+        mouseY > 440 && mouseY < 560) {
 
-        currentScreen = nextLevel;
+        // Move to the next message
+        if (endingDialogueNumber < 2) {
+            endingDialogueNumber = endingDialogueNumber + 1;
+        }
+
+        // Show the final ending screen
+        else {
+            showingEndingDialogue = false;
+            currentScreen = "ending";
+        }
+    }
+
+    // Ending screen
+    else if (currentScreen === "ending") {
+        drawEndingScreen();
     }
 
     // Retry button on game over screen
