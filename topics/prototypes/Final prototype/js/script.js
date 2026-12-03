@@ -75,6 +75,7 @@ let health = [true, true, true];
 
 // Ending dialogue
 let showingEndingDialogue = false;
+let endingDialogueNumber = 0;
 
 /**
  * Canvas setup for the game 
@@ -682,10 +683,24 @@ function drawLevel3Screen() {
 function drawEndingDialogue() {
 
     // Dialogue box background
+    push();
+
     fill("#170b10");
     stroke("#8e2142");
     strokeWeight(2);
     rect(30, 440, 580, 120);
+
+    // Dialogue text
+    textFont("Chiller");
+    textSize(35);
+    textAlign(LEFT, CENTER);
+    noStroke();
+    fill("#ffc8e3");
+
+    // First message
+    if (endingDialogueNumber === 0) {
+        text("You weren't supposed to escape...", 55, 500);
+    }
 }
 
 /**
