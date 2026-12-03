@@ -26,11 +26,13 @@ let level3X = 490;
 let levelY = 320;
 let levelSize = 120;
 
-// Level 1 object images
+// object images
 let dresserImage;
 let lampImage;
 let mirrorImage;
+let corruptedMirrorImage;
 let bunnyImage;
+
 
 // Bunny visibility
 let bunnyVisible = true;
@@ -80,6 +82,7 @@ async function setup() {
     bunnyImage = await loadImage("assets/images/stuffedbunny.png");
     heartImage = await loadImage("assets/images/heart.png");
     entityImage = await loadImage("assets/images/entity.png");
+    corruptedMirrorImage = await loadImage("assets/images/entitymirror.png");
     rockingChairImage = await loadImage("assets/images/Chair.png");
 }
 
