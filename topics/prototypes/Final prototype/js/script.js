@@ -716,6 +716,12 @@ function drawEndingDialogue() {
 }
 
 /**
+ * Displays the final ending screen
+ */
+function drawEndingScreen() {
+}
+
+/**
  * Displays the next button
  */
 function drawNextButton() {
