@@ -452,10 +452,14 @@ function drawNextLevelScreen() {
     fill("#ffc8e3");
     text("FOR NOW...", 320, 247);
 
-    pop();
 }
 
+/**
+ * Displays the next button
+ */
+function drawNextButton() {
 
+}
 /**
  * Restarts the current level
  */
