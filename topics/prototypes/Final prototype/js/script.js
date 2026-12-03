@@ -603,6 +603,7 @@ function drawNextButton() {
 
     pop();
 }
+
 /**
  * Restarts the current level
  */
@@ -622,17 +623,25 @@ function retryGame() {
     startTime = millis();
     memorizing = true;
 
-    // reset entity 
-    entityX = -180;
-    entityMoving = false;
-
     // Loading screen
     showingLoadingScreen = false;
     loadingStartTime = 0;
 
+    // Reset Level 1 entity
+    entityX = -180;
+    entityMoving = false;
 
+    // Reset Level 2 mirror
+    mirrorChanged = false;
+
+    // Reset Level 2 entity
+    entityAppearances = 0;
+    entityVisible = false;
+    entityX2 = 0;
+    entityY2 = 0;
+    entitySize2 = 150;
+    entityTimer = millis();
 }
-
 
 /**
  * Drawing background images and furniture images
@@ -640,7 +649,7 @@ function retryGame() {
 function draw() {
 
     // Game over screen
-    if (currentScreen === "level1" && gameOver === true) {
+    if (gameOver === true) {
         drawGameOverScreen();
     }
 
@@ -672,10 +681,6 @@ function draw() {
     // Next level screen
     else if (currentScreen === "nextLevel") {
         drawNextLevelScreen();
-    }
-
-    // Next button on next level screen
-    if (currentScreen === "nextLevel") {
         drawNextButton();
     }
 
@@ -683,7 +688,6 @@ function draw() {
     else if (currentScreen === "level2") {
         drawLevel2Screen();
     }
-
 }
 
 /**
@@ -718,7 +722,7 @@ function mousePressed() {
 
     // Back buttons
 
-    // Instruction screen 
+    // Instruction screen
     else if (currentScreen === "instructions" &&
         mouseX > 65 && mouseX < 135 &&
         mouseY > 480 && mouseY < 520) {
@@ -743,15 +747,12 @@ function mousePressed() {
 
         currentScreen = "level1";
 
-
         timer = 10;
         startTime = millis();
         memorizing = true;
-
     }
 
     // Level 2 button
-
     else if (currentScreen === "levels" &&
         mouseX > level2X - levelSize / 2 &&
         mouseX < level2X + levelSize / 2 &&
@@ -768,18 +769,14 @@ function mousePressed() {
         health = [true, true, true];
 
         showingLoadingScreen = false;
-
         mirrorChanged = false;
+        gameOver = false;
 
-        timer = 10;
-        startTime = millis();
-        memorizing = true;
-
-        bunnyVisible = true;
-        health = [true, true, true];
-
-        showingLoadingScreen = false;
-        mirrorChanged = false;
+        // Reset Level 2 entity
+        entityAppearances = 0;
+        entityVisible = false;
+        entitySize2 = 150;
+        entityTimer = millis();
     }
 
     // Click the corrupted mirror in Level 2
@@ -817,7 +814,10 @@ function mousePressed() {
                 }
             }
 
-
+            // Game over when all hearts are gone
+            if (heartsLeft === 0) {
+                gameOver = true;
+            }
         }
     }
 
@@ -830,7 +830,7 @@ function mousePressed() {
     }
 
     // Retry button on game over screen
-    else if (currentScreen === "level1" &&
+    else if ((currentScreen === "level1" || currentScreen === "level2") &&
         gameOver === true &&
         mouseX > 250 && mouseX < 390 &&
         mouseY > 332 && mouseY < 388) {
@@ -877,6 +877,5 @@ function mousePressed() {
                 gameOver = true;
             }
         }
-
     }
 }
