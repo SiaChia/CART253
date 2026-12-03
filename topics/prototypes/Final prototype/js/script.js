@@ -459,6 +459,22 @@ function drawNextLevelScreen() {
  */
 function drawNextButton() {
 
+    push();
+
+    rectMode(CENTER);
+    strokeWeight(2);
+    stroke("#ffc8e3");
+    fill("#3f0101");
+    rect(320, 370, 140, 55);
+
+    textAlign(CENTER, CENTER);
+    textFont("Chiller");
+    textSize(40);
+    noStroke();
+    fill("#ffc8e3");
+    text("NEXT", 320, 375);
+
+    pop();
 }
 /**
  * Restarts the current level
@@ -529,6 +545,11 @@ function draw() {
     // Next level screen
     else if (currentScreen === "nextLevel") {
         drawNextLevelScreen();
+    }
+
+    // Next button on next level screen
+    if (currentScreen === "nextLevel") {
+        drawNextButton();
     }
 }
 
