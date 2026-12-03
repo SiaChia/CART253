@@ -582,6 +582,13 @@ function drawLevel2Screen() {
 }
 
 /**
+ * Displays Level 3
+ */
+function drawLevel3Screen() {
+
+}
+
+/**
  * Displays the next button
  */
 function drawNextButton() {
