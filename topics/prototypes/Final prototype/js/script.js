@@ -945,6 +945,9 @@ function mousePressed() {
         timer = 10;
         startTime = millis();
         memorizing = true;
+
+        // Reset bunny
+        bunnyVisible = true;
     }
 
     // Level 1 button
