@@ -16,6 +16,9 @@ let instructionsBackground;
 // Current screen
 let currentScreen = "title";
 
+// Next level screen
+let nextLevel = "level2";
+
 // Game state
 let gameOver = false;
 
@@ -586,6 +589,8 @@ function drawLevel2Screen() {
  */
 function drawLevel3Screen() {
 
+    // Background image
+    image(roomBackground, 0, 0, 640, 600);
 }
 
 /**
