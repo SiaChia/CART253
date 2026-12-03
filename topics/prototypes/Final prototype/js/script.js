@@ -33,6 +33,8 @@ let mirrorImage;
 let corruptedMirrorImage;
 let bunnyImage;
 
+// Changed mirror 
+let mirrorChanged = false;
 
 // Bunny visibility
 let bunnyVisible = true;
@@ -482,6 +484,7 @@ function drawLevel2Screen() {
 
         if (millis() - loadingStartTime >= loadingDuration * 1000) {
             showingLoadingScreen = false;
+            mirrorChanged = true;
         }
 
         return;
@@ -499,7 +502,12 @@ function drawLevel2Screen() {
     image(dresserImage, 170, 120, 400, 400);
 
     // Mirror
-    image(mirrorImage, 400, 50, 370, 500);
+    if (mirrorChanged === true) {
+        image(corruptedMirrorImage, 400, 50, 370, 500);
+    }
+    else {
+        image(mirrorImage, 400, 50, 370, 500);
+    }
 
     // Rocking chair
     image(rockingChairImage, -70, 180, 400, 450);
@@ -718,6 +726,18 @@ function mousePressed() {
         health = [true, true, true];
 
         showingLoadingScreen = false;
+
+        mirrorChanged = false;
+
+        timer = 10;
+        startTime = millis();
+        memorizing = true;
+
+        bunnyVisible = true;
+        health = [true, true, true];
+
+        showingLoadingScreen = false;
+        mirrorChanged = false;
     }
 
     // Next button on next level screen
