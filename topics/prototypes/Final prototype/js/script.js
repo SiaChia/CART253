@@ -562,6 +562,11 @@ function draw() {
         drawNextButton();
     }
 
+    // Level 2 screen
+    else if (currentScreen === "level2") {
+        drawLevel2Screen();
+    }
+
 }
 
 /**
