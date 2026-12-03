@@ -709,7 +709,11 @@ function drawEndingDialogue() {
 
     // Third message
     else if (endingDialogueNumber === 2) {
-        text("DONT LEAVE ME...", 55, 500);
+
+        textAlign(CENTER, CENTER);
+        textSize(65);
+        fill("#d20606");
+        text("DONT LEAVE ME...", 320, 500);
     }
 
     pop();
@@ -741,6 +745,24 @@ function drawEndingScreen() {
     // Main text
     fill("#ffc8e3");
     text("IT ABSORBED YOU", 320, 117);
+
+    pop();
+
+    // Play again button
+    push();
+
+    rectMode(CENTER);
+    strokeWeight(2);
+    stroke("#ffc8e3");
+    fill("#3f0101");
+    rect(320, 500, 180, 60);
+
+    textFont("Chiller");
+    textAlign(CENTER, CENTER);
+    textSize(40);
+    noStroke();
+    fill("#ffc8e3");
+    text("PLAY AGAIN", 320, 505);
 
     pop();
 }
