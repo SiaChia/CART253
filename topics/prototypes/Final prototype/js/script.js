@@ -425,7 +425,26 @@ function drawNextLevelScreen() {
 
     // Background image
     image(instructionsBackground, 0, 0, 640, 600);
+
+    // Next level title
+    push();
+
+    textFont("Chiller");
+    textAlign(CENTER, CENTER);
+    textSize(100);
+    noStroke();
+
+    // Red shadow
+    fill("#650000");
+    text("YOU SURVIVED", 323, 120);
+
+    // Main title
+    fill("#ffc8e3");
+    text("YOU SURVIVED", 320, 117);
+
+    pop();
 }
+
 
 /**
  * Restarts the current level
