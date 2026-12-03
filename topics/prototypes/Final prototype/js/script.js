@@ -618,23 +618,31 @@ function drawLevel3Screen() {
     // Room background
     image(roomBackground, 0, 0, 640, 600);
 
-    // Objects
+    // Objects and entity
 
-    // Lamp
-    image(lampImage, 210, 90, 200, 250);
+    if (memorizing === true) {
 
-    // Dresser
-    image(dresserImage, 170, 120, 400, 400);
+        // Lamp
+        image(lampImage, 210, 90, 200, 250);
 
-    // Mirror
-    image(mirrorImage, 400, 50, 370, 500);
+        // Dresser
+        image(dresserImage, 170, 120, 400, 400);
 
-    // Rocking chair
-    image(rockingChairImage, -70, 180, 400, 450);
+        // Mirror
+        image(mirrorImage, 400, 50, 370, 500);
 
-    // Stuffed bunny
-    if (bunnyVisible === true) {
+        // Rocking chair
+        image(rockingChairImage, -70, 180, 400, 450);
+
+        // Stuffed bunny
         image(bunnyImage, 300, 350, 210, 240);
+    }
+
+    // Show entity after memorization and loading
+    else {
+
+        // Entity in the middle of the room
+        image(entityImage, 170, 100, 300, 400);
     }
 
     // Timer display
