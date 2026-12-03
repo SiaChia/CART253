@@ -468,6 +468,7 @@ function drawNextLevelScreen() {
     fill("#ffc8e3");
     text("FOR NOW...", 320, 247);
 
+    pop();
 }
 
 /**
