@@ -459,9 +459,76 @@ function drawNextLevelScreen() {
  */
 function drawLevel2Screen() {
 
-    // Background image
+    // Timer countdown
+    if (memorizing === true) {
+        timer = 10 - (millis() - startTime) / 1000;
+
+        if (timer <= 0) {
+            timer = 0;
+            memorizing = false;
+            bunnyVisible = false;
+
+            // Loading screen
+            showingLoadingScreen = true;
+            loadingStartTime = millis();
+
+        }
+    }
+
+    // Show black screen for 3 seconds
+    if (showingLoadingScreen === true) {
+        drawLoadingScreen();
+
+        if (millis() - loadingStartTime >= loadingDuration * 1000) {
+            showingLoadingScreen = false;
+        }
+
+        return;
+    }
+
+    // Room background
     image(roomBackground, 0, 0, 640, 600);
 
+    // Objects
+
+    // Lamp
+    image(lampImage, 210, 90, 200, 250);
+
+    // Dresser
+    image(dresserImage, 170, 120, 400, 400);
+
+    // Mirror
+    image(mirrorImage, 400, 50, 370, 500);
+
+    // Rocking chair
+    image(rockingChairImage, -70, 180, 400, 450);
+
+    // Stuffed bunny
+    if (bunnyVisible === true) {
+        image(bunnyImage, 300, 350, 210, 240);
+    }
+
+    // Timer display
+
+    push();
+
+    textFont("Chiller");
+    textSize(50);
+    textAlign(CENTER, CENTER);
+    noStroke();
+
+    // Red shadow
+    fill("#650000");
+    text(ceil(timer), 583, 43);
+
+    // Pink timer
+    fill("#ffc8e3");
+    text(ceil(timer), 580, 40);
+
+    pop();
+
+    // Display health
+    drawHealth();
 }
 
 /**
