@@ -939,6 +939,7 @@ function mousePressed() {
         mouseX > 250 && mouseX < 390 &&
         mouseY > 342 && mouseY < 398) {
 
+        currentScreen = nextLevel;
     }
 
     // Level 1 button
