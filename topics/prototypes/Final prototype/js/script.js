@@ -73,6 +73,9 @@ let showingLoadingScreen = false;
 // Player health
 let health = [true, true, true];
 
+// Ending dialogue
+let showingEndingDialogue = false;
+
 /**
  * Canvas setup for the game 
  */
@@ -666,12 +669,23 @@ function drawLevel3Screen() {
 
     // Display health
     drawHealth();
+
+    // Display ending dialogue
+    if (showingEndingDialogue === true) {
+        drawEndingDialogue();
+    }
 }
 
 /**
  * Displays the ending dialogue box
  */
 function drawEndingDialogue() {
+
+    // Dialogue box background
+    fill("#170b10");
+    stroke("#8e2142");
+    strokeWeight(2);
+    rect(30, 440, 580, 120);
 }
 
 /**
@@ -957,6 +971,20 @@ function mousePressed() {
         mouseY > 332 && mouseY < 388) {
 
         retryGame();
+    }
+
+    // Click the entity in Level 3
+    else if (currentScreen === "level3" &&
+        memorizing === false &&
+        showingEndingDialogue === false &&
+        gameOver === false) {
+
+        // Check if the player clicked the entity
+        if (mouseX > 170 && mouseX < 470 &&
+            mouseY > 100 && mouseY < 500) {
+
+            showingEndingDialogue = true;
+        }
     }
 
     // Find the missing bunny
