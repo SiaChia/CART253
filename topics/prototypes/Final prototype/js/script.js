@@ -700,6 +700,11 @@ function draw() {
     else if (currentScreen === "level2") {
         drawLevel2Screen();
     }
+
+    // Level 3 screen
+    else if (currentScreen === "level3") {
+        drawLevel3Screen();
+    }
 }
 
 /**
@@ -801,6 +806,9 @@ function mousePressed() {
         if (mouseX > 400 && mouseX < 640 &&
             mouseY > 50 && mouseY < 550) {
 
+            // Set the next level
+            nextLevel = "level3";
+
             currentScreen = "nextLevel";
         }
 
@@ -838,7 +846,7 @@ function mousePressed() {
         mouseX > 250 && mouseX < 390 &&
         mouseY > 342 && mouseY < 398) {
 
-        currentScreen = "level2";
+        currentScreen = nextLevel;
     }
 
     // Retry button on game over screen
@@ -858,6 +866,9 @@ function mousePressed() {
         // Correct click: clicked where the bunny disappeared
         if (mouseX > 300 && mouseX < 510 &&
             mouseY > 350 && mouseY < 590) {
+
+            // Set the next level
+            nextLevel = "level2";
 
             currentScreen = "nextLevel";
         }
@@ -890,4 +901,4 @@ function mousePressed() {
             }
         }
     }
-}
+}  
