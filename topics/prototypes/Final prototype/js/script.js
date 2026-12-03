@@ -499,9 +499,16 @@ function drawLevel2Screen() {
     }
 
     // Make entity appear and disappear
-    if (mirrorChanged === true && entityAppearances < 5) {
+    if (mirrorChanged === true) {
 
-        if (millis() - entityTimer > 2000) {
+        // Make entity disappear
+        if (entityVisible === true && millis() - entityTimer > 1000) {
+            entityVisible = false;
+            entityTimer = millis();
+        }
+
+        // Make entity appear
+        if (entityVisible === false && entityAppearances < 5 && millis() - entityTimer > 2000) {
 
             entityX2 = random(0, 400);
             entityY2 = random(0, 300);
