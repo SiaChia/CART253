@@ -879,6 +879,11 @@ function draw() {
     else if (currentScreen === "level3") {
         drawLevel3Screen();
     }
+
+    // Ending screen
+    else if (currentScreen === "ending") {
+        drawEndingScreen();
+    }
 }
 
 /**
@@ -1053,9 +1058,13 @@ function mousePressed() {
         }
     }
 
-    // Ending screen
-    else if (currentScreen === "ending") {
-        drawEndingScreen();
+    // Click the dialogue box to show ending
+    else if (currentScreen === "level3" &&
+        showingEndingDialogue === true &&
+        mouseX > 30 && mouseX < 610 &&
+        mouseY > 440 && mouseY < 560) {
+
+        endingDialogueNumber = endingDialogueNumber + 1;
     }
 
     // Retry button on game over screen
@@ -1088,6 +1097,14 @@ function mousePressed() {
         mouseY > 440 && mouseY < 560) {
 
         endingDialogueNumber = endingDialogueNumber + 1;
+    }
+
+    // Play Again button on ending screen
+    else if (currentScreen === "ending" &&
+        mouseX > 230 && mouseX < 410 &&
+        mouseY > 470 && mouseY < 530) {
+
+        currentScreen = "title";
     }
 
     // Find the missing bunny
