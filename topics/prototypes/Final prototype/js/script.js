@@ -725,6 +725,24 @@ function drawEndingScreen() {
 
     // Display the massive entity
     image(entityImage, -100, -100, 850, 800);
+
+    // Ending title
+    push();
+
+    textFont("Chiller");
+    textAlign(CENTER, CENTER);
+    textSize(90);
+    noStroke();
+
+    // Red shadow
+    fill("#650000");
+    text("IT ABSORBED YOU", 323, 120);
+
+    // Main text
+    fill("#ffc8e3");
+    text("IT ABSORBED YOU", 320, 117);
+
+    pop();
 }
 
 /**
