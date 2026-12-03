@@ -669,6 +669,12 @@ function drawLevel3Screen() {
 }
 
 /**
+ * Displays the ending dialogue box
+ */
+function drawEndingDialogue() {
+}
+
+/**
  * Displays the next button
  */
 function drawNextButton() {
