@@ -797,6 +797,25 @@ function mousePressed() {
         entityTimer = millis();
     }
 
+    // Level 3 button
+    else if (currentScreen === "levels" &&
+        mouseX > level3X - levelSize / 2 &&
+        mouseX < level3X + levelSize / 2 &&
+        mouseY > levelY - levelSize / 2 &&
+        mouseY < levelY + levelSize / 2) {
+
+        currentScreen = "level3";
+
+        timer = 10;
+        startTime = millis();
+        memorizing = true;
+
+        bunnyVisible = true;
+        health = [true, true, true];
+
+        gameOver = false;
+    }
+
     // Click the corrupted mirror in Level 2
     else if (currentScreen === "level2" &&
         memorizing === false &&
