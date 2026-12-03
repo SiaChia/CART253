@@ -442,10 +442,15 @@ function drawNextLevelScreen() {
     fill("#ffc8e3");
     text("YOU SURVIVED", 320, 117);
 
+    // Subtitle shadow
+    textSize(50);
+    fill("#650000");
+    text("FOR NOW...", 323, 250);
+
     // Subtitle
     textSize(50);
     fill("#ffc8e3");
-    text("FOR NOW...", 320, 190);
+    text("FOR NOW...", 320, 247);
 
     pop();
 }
