@@ -41,10 +41,17 @@ let bunnyVisible = true;
 let rockingChairImage;
 let entityImage;
 
-// Entity movement
+//  Level 1 Entity movement
 let entityX = -180;
 let entitySpeed = 7;
 let entityMoving = false;
+
+// Level 2 entity
+let entityAppearances = 0;
+let entityVisible = false;
+let entityX2 = 0;
+let entityY2 = 0;
+let entitySize2 = 150;
 
 // Health heart image
 let heartImage;
