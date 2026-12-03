@@ -751,6 +751,7 @@ function mousePressed() {
     }
 
     // Level 2 button
+
     else if (currentScreen === "levels" &&
         mouseX > level2X - levelSize / 2 &&
         mouseX < level2X + levelSize / 2 &&
@@ -783,12 +784,40 @@ function mousePressed() {
 
     // Click the corrupted mirror in Level 2
     else if (currentScreen === "level2" &&
-        mirrorChanged === true) {
+        memorizing === false &&
+        mirrorChanged === true &&
+        gameOver === false) {
 
+        // Correct click: clicked the mirror
         if (mouseX > 400 && mouseX < 640 &&
             mouseY > 50 && mouseY < 550) {
 
             currentScreen = "nextLevel";
+        }
+
+        // Incorrect click: clicked somewhere else
+        else {
+
+            // Remove one heart
+            for (let i = 0; i < health.length; i++) {
+
+                if (health[i] === true) {
+                    health[i] = false;
+                    break;
+                }
+            }
+
+            // Count remaining hearts
+            let heartsLeft = 0;
+
+            for (let i = 0; i < health.length; i++) {
+
+                if (health[i] === true) {
+                    heartsLeft++;
+                }
+            }
+
+
         }
     }
 
