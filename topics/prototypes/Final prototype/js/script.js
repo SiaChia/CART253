@@ -52,6 +52,7 @@ let entityVisible = false;
 let entityX2 = 0;
 let entityY2 = 0;
 let entitySize2 = 150;
+let entityTimer = 0;
 
 // Health heart image
 let heartImage;
@@ -497,8 +498,26 @@ function drawLevel2Screen() {
         return;
     }
 
+    // Make entity appear and disappear
+    if (mirrorChanged === true && entityAppearances < 5) {
+
+        if (millis() - entityTimer > 2000) {
+
+            entityX2 = random(0, 400);
+            entityY2 = random(0, 300);
+
+            entitySize2 = entitySize2 + 100;
+
+            entityVisible = true;
+            entityAppearances = entityAppearances + 1;
+
+            entityTimer = millis();
+        }
+    }
+
     // Room background
     image(roomBackground, 0, 0, 640, 600);
+
 
     // Objects
 
@@ -524,6 +543,11 @@ function drawLevel2Screen() {
         image(bunnyImage, 300, 350, 210, 240);
     }
 
+    // Make entity appear
+    if (entityVisible === true) {
+        image(entityImage, entityX2, entityY2, entitySize2, entitySize2);
+    }
+
     // Timer display
 
     push();
@@ -543,8 +567,11 @@ function drawLevel2Screen() {
 
     pop();
 
+
     // Display health
     drawHealth();
+
+
 }
 
 /**
