@@ -455,6 +455,16 @@ function drawNextLevelScreen() {
 }
 
 /**
+ * Displays Level 2
+ */
+function drawLevel2Screen() {
+
+    // Background image
+    image(roomBackground, 0, 0, 640, 600);
+
+}
+
+/**
  * Displays the next button
  */
 function drawNextButton() {
@@ -551,6 +561,7 @@ function draw() {
     if (currentScreen === "nextLevel") {
         drawNextButton();
     }
+
 }
 
 /**
