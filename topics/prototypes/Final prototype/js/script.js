@@ -466,12 +466,10 @@ function drawLevel2Screen() {
         if (timer <= 0) {
             timer = 0;
             memorizing = false;
-            bunnyVisible = false;
 
             // Loading screen
             showingLoadingScreen = true;
             loadingStartTime = millis();
-
         }
     }
 
@@ -708,6 +706,15 @@ function mousePressed() {
         mouseY < levelY + levelSize / 2) {
 
         currentScreen = "level2";
+
+        timer = 10;
+        startTime = millis();
+        memorizing = true;
+
+        bunnyVisible = true;
+        health = [true, true, true];
+
+        showingLoadingScreen = false;
     }
 
     // Next button on next level screen
