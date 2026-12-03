@@ -633,6 +633,14 @@ function mousePressed() {
 
     }
 
+    // Next button on next level screen
+    else if (currentScreen === "nextLevel" &&
+        mouseX > 250 && mouseX < 390 &&
+        mouseY > 342 && mouseY < 398) {
+
+        currentScreen = "level2";
+    }
+
     // Retry button on game over screen
     else if (currentScreen === "level1" &&
         gameOver === true &&
