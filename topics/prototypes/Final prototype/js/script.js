@@ -781,6 +781,17 @@ function mousePressed() {
         mirrorChanged = false;
     }
 
+    // Click the corrupted mirror in Level 2
+    else if (currentScreen === "level2" &&
+        mirrorChanged === true) {
+
+        if (mouseX > 400 && mouseX < 640 &&
+            mouseY > 50 && mouseY < 550) {
+
+            currentScreen = "nextLevel";
+        }
+    }
+
     // Next button on next level screen
     else if (currentScreen === "nextLevel" &&
         mouseX > 250 && mouseX < 390 &&
