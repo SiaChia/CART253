@@ -150,3 +150,15 @@ Despite these frustrations, I’ve had so much fun creating this project and I g
 ![Level1](./images/level1.png)
 
 ![GameOver](./images/Gameover.png)
+
+## Tuesday. December 8th, 2026
+
+### Final Prototype: Week 4
+
+I am proud to say that after hours of work, I have finally finished my game. I am so happy with the finished product, it’s relatively simple looking, but it took so much code and brain power to make everything work. This is the most amount of code I have ever done. I’m glad that everything turned out well in the end. 
+
+This week’s process of coding was very long as I needed to finish all the levels. Everything took really long because I had to figure out how to make my next level screen correlate with all my other levels and it was honestly a mess. Perhaps there could’ve been an easier way to organize and do it but that’s how I did it and it worked. I have also noticed that depending on your device, (if you have an apple device) the chiller font I used won’t show up.  Instead a different font will show up and that font displays big. This is annoying, I am not exactly sure how I could fix this. I think if I download the font somehow and load it in my code maybe that would work. What I’ve done instead is just change the sizes of the font to make it compatible with the font that will show up if you have an apple device. 
+
+I had several different ideas for my last 2 levels. My idea for level 2 was to have the entity appear in random positions and gradually get bigger while you’re memorizing the room. I just wanted something simple and silly to happen as I want the entity to be doing unexpected things throughout the game. For the last level, you’ll see the entity in the middle floating up and down quickly. This was not planned; I was just trying different things to make him float while I was scrolling through p5. I ended up liking it a lot, I started laughing the first time I saw it bouncing up and down. As goofy as it looked, I also think it added more to that unsettling feel. Honestly, it was a happy accident that I ended up keeping in the final prototype. I did this by experimenting with sin and frame count which I have never done before. This allowed me to add a cool animation to my entity. For my final screen. I wanted the entity to fill the screen and added a “play again” button to go back to the title screen.
+
+All in all, I really enjoyed this project. It gave me a lot of creative freedom to just make whatever I wanted. Furthermore, this motivated me to keep thinking of new ideas no matter how weird, absurd, or goofy they were. It took a lot of hard work and patience but once I was done, it felt amazing. When I finish university, I want to look back at this project and remember where I started. I hope that in the future, I’ll have a stronger grasp of coding to create complex, creative projects that are meaningful to me and others. 

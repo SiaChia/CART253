@@ -1018,8 +1018,8 @@ function mousePressed() {
         gameOver === false) {
 
         // Correct click: clicked the mirror
-        if (mouseX > 340 && mouseX < 535 &&
-            mouseY > 180 && mouseY < 500) {
+        if (mouseX > 490 && mouseX < 640 &&
+            mouseY > 140 && mouseY < 550) {
 
             // Set the next level
             nextLevel = "level3";
