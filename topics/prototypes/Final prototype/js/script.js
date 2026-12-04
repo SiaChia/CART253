@@ -735,7 +735,7 @@ function drawEndingScreen() {
 
     textFont("Chiller");
     textAlign(CENTER, CENTER);
-    textSize(90);
+    textSize(80);
     noStroke();
 
     // Red shadow
@@ -762,7 +762,7 @@ function drawEndingScreen() {
     textSize(40);
     noStroke();
     fill("#ffc8e3");
-    text("PLAY AGAIN", 320, 505);
+    text("PLAY AGAIN", 320, 245);
 
     pop();
 }
