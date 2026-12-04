@@ -162,3 +162,9 @@ This week’s process of coding was very long as I needed to finish all the leve
 I had several different ideas for my last 2 levels. My idea for level 2 was to have the entity appear in random positions and gradually get bigger while you’re memorizing the room. I just wanted something simple and silly to happen as I want the entity to be doing unexpected things throughout the game. For the last level, you’ll see the entity in the middle floating up and down quickly. This was not planned; I was just trying different things to make him float while I was scrolling through p5. I ended up liking it a lot, I started laughing the first time I saw it bouncing up and down. As goofy as it looked, I also think it added more to that unsettling feel. Honestly, it was a happy accident that I ended up keeping in the final prototype. I did this by experimenting with sin and frame count which I have never done before. This allowed me to add a cool animation to my entity. For my final screen. I wanted the entity to fill the screen and added a “play again” button to go back to the title screen.
 
 All in all, I really enjoyed this project. It gave me a lot of creative freedom to just make whatever I wanted. Furthermore, this motivated me to keep thinking of new ideas no matter how weird, absurd, or goofy they were. It took a lot of hard work and patience but once I was done, it felt amazing. When I finish university, I want to look back at this project and remember where I started. I hope that in the future, I’ll have a stronger grasp of coding to create complex, creative projects that are meaningful to me and others. 
+ 
+![level2](./images/level2.png)
+
+![level3](./images/level3.png)
+
+![final](./images/final.png)
