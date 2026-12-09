@@ -402,7 +402,7 @@ function drawGameOverScreen() {
     push();
 
     textFont("Chiller");
-    textSize(100);
+    textSize(70);
     textAlign(CENTER, CENTER);
     noStroke();
 
@@ -451,7 +451,7 @@ function drawNextLevelScreen() {
 
     textFont("Chiller");
     textAlign(CENTER, CENTER);
-    textSize(100);
+    textSize(70);
     noStroke();
 
     // Red shadow
